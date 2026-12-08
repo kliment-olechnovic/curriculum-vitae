@@ -2,7 +2,7 @@
 
 <img style="width:180px;float:right;margin:20px;" src="photo_alt.jpg">
 
-Atnaujinta 2026-10-12.  
+Atnaujinta 2026-12-08.  
 Nuoroda į CV anglų kalba:
 [https://www.kliment.lt](https://www.kliment.lt)
  | [pdf](https://kliment-olechnovic.github.io/curriculum-vitae/Kliment_Olechnovic_CV.pdf).
@@ -319,6 +319,7 @@ Viršelis žurnalui *Proteins*. 2019 Volume 85, Issue 6.
 
 ### Žodiniai pranešimai tarptautinėse konferencijose
 
+* CASP17 konferencija, Italija, Roma (2022)
 * Open Databases Integration for Materials Design Workshop, Lietuva, Vilnius (2025)
 * Computing in Crystallography Forum, Lenkija, Poznanė (2025)
 * PSB Symposium on Machine Learning in Cellular Structural Biology, Prancūzija, Grenoblis (2025)

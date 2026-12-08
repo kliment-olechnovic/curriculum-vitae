@@ -18,7 +18,7 @@
 
 <img style="width:180px;float:right;margin:20px;" src="photo_alt.jpg">
 
-Updated on 2026-10-12.  
+Updated on 2026-12-08.  
 Latest CV online:
 [https://www.kliment.lt](https://www.kliment.lt)
  | [pdf](https://kliment-olechnovic.github.io/curriculum-vitae/Kliment_Olechnovic_CV.pdf).
@@ -346,6 +346,7 @@ Cover Image for *Proteins*. 2019 Volume 85, Issue 6.
 
 ### Oral presentations at international conferences
 
+* CASP17 meeting, Italy, Rome (2026)
 * Open Databases Integration for Materials Design Workshop, Lithuania, Vilnius (2025)
 * Computing in Crystallography Forum, Poland, Poznan (2025)
 * PSB Symposium on Machine Learning in Cellular Structural Biology, France, Grenoble (2025)
